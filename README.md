@@ -1,6 +1,9 @@
 # En: Skillbox_weblayout_3.0_Module-8_task-1_Gazprom-bank_site_resolution-fluid-layout
 # Ru: Задание 1 из модуля 8 курса Skillbox по веб-верстке (версия 3.0): сайт Газпромбанка с резиновой версткой под разные разрешения экрана ("резиновая верстка").
 
+### Пожалуйста, поставьте звезду ⭐ если этот проект Вас заинтересовал
+### Please give this project a star ⭐ if you found it interesting.
+
 En: Completed coursework for the Skillbox Web Development 3.0 course, Module 8, Assignment 1: Single-page layout for the Gazprombank site for resolution-fluid-layout
 Ru: Задание 1 из модуля 8 курса Skillbox по веб-верстке (версия 3.0): сайт Газпромбанка с резиновой версткой под разные разрешения экрана ("резиновая верстка").
 
